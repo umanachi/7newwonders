@@ -1985,7 +1985,6 @@ MonoBehaviour:
   - {fileID: 2197776724731547905, guid: 7a85e907885ea2543a01c3dcd3efff9c, type: 3}
   - {fileID: 3952737074916794850, guid: 92b20994fe05c4349b3c00a9737ae7a0, type: 3}
   - {fileID: 2176225251135912791, guid: a95fc06e09e8ffb4bb9fc2c78546b591, type: 3}
-  xrorigin: {fileID: 0}
 --- !u!1 &637151521 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 5963138107579739024, guid: 02644bbd28622410a84cf154fc436b8a, type: 3}

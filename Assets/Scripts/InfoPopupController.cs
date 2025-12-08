@@ -7,7 +7,7 @@ public class InfoPopupController : MonoBehaviour
 
     [SerializeField] public GameObject infoTextPrefab;
 
-    public Vector3 textOffset = new Vector3(0, 0.5f, 0);
+    public Vector3 textOffset = new Vector3(0, 0.7f, 0);
 
     private GameObject spawnedTextObject;
     private MultipleImageManager multiImageManager;

@@ -11,13 +11,13 @@ public class MultipleImageManager : MonoBehaviour
     private Dictionary<string, GameObject> m_arObjects;
     public Dictionary<string, string> WondersInfo = new Dictionary<string, string>()
     {
-        {"tajmahal", "TAJ MAHAL INFO" },
-        {"petra", "PETRA INFO" },
-        {"machupicchu", "MACHU PICCHU INFO" },
-        {"greatwall", "GREAT WALL OF CHINA INFO" },
-        {"colosseum", "COLOSSEUM INFO" },
-        {"christredeemer", "CHRIST THE REDEEMER INFO" },
-        {"chichenitza", "CHICHEN ITZA INFO" }
+        {"tajmahal", "The Taj Mahal is a marble mausoleum in Uttar Pradesh, India. It was commisioned in 1631 by the 5th Mughal emperor Shah Jahan to house his wife's tomb." },
+        {"petra", "Petra is an ancient city and archaeological site in southern Jordan. It is famouse for rock-cut architecture (notably the 1st century Al-Khazneh tomb displayed here)." },
+        {"machupicchu", "Machu Picchu is a 15th-century Inca citadel in Peru on a mountain ridge at 7,970 feet, often called the 'Lost City of the Incas'." },
+        {"greatwall", "The Great Wall of China is a series of fortification built from the 7th century as protection against nomadic groups. The 'wall' spans 13,171 miles." },
+        {"colosseum", "The Colosseum is a limestone amphitheatre in the center of Rome, Italy, and was completed in 80 AD. It is the largest ancient and standing amphitheatre in the world." },
+        {"christredeemer", "Christ the Redeemer is a statue of Jesus in Rio de Janeiro, Brazil, completed in 1931. It is 98 ft tall, weighs 635 metric tons, and is located at the peak of the Corcovado mountain." },
+        {"chichenitza", "Chichén Itzá was a Mayan city in Yucatán, Mexico. It may have had the most diverse population in the Maya world. This is one of the most famous buildings, the Temple of Kukulcán." }
     };
 
     private void Start()
