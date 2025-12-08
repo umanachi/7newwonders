@@ -132,10 +132,10 @@ MonoBehaviour:
   m_PlaneClassifications: 0
   m_UseInteractorOrientation: 0
   m_MinScale: 0.05
-  m_MaxScale: 1.5
+  m_MaxScale: 1
   m_ScaleSensitivity: 0.15
   m_Elasticity: 0.15
-  m_EnableElasticBreakLimit: 1
+  m_EnableElasticBreakLimit: 0
   m_ElasticBreakLimit: 0.5
 --- !u!54 &3782796904509888321
 Rigidbody:
@@ -317,7 +317,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   infoTextPrefab: {fileID: 7281956677617759844, guid: 36ee53d51e03d23468187a8035e62adf, type: 3}
-  textOffset: {x: 0, y: 0.5, z: 0}
+  textOffset: {x: 0, y: 1.5, z: 0}
 --- !u!1001 &4177838430642538564
 PrefabInstance:
   m_ObjectHideFlags: 0

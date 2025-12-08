@@ -7,14 +7,16 @@ public class InfoPopupController : MonoBehaviour
 
     [SerializeField] public GameObject infoTextPrefab;
 
-    public Vector3 textOffset = new Vector3(0, 0.7f, 0);
+    public Vector3 textOffset = new Vector3(0, 3f, 0);
 
     private GameObject spawnedTextObject;
     private MultipleImageManager multiImageManager;
-
+    private Transform mainCameraTransform;
+    
     void Start()
     {
         multiImageManager = FindFirstObjectByType<MultipleImageManager>();
+        mainCameraTransform = Camera.main.transform;
         string prefabName = this.gameObject.name;
         string infoText = "Info not found";
         if (multiImageManager.WondersInfo.ContainsKey(prefabName))
@@ -23,6 +25,7 @@ public class InfoPopupController : MonoBehaviour
         }
         // Instantiate the text prefab as a child of this object (the AR Model)
         spawnedTextObject = Instantiate(infoTextPrefab, transform);
+        
 
         // Position the text relative to the model
         spawnedTextObject.transform.localPosition = textOffset;
@@ -41,7 +44,7 @@ public class InfoPopupController : MonoBehaviour
         // Override inherited rotation every frame
         if (spawnedTextObject != null)
         {
-            spawnedTextObject.transform.rotation = Quaternion.identity;
+            spawnedTextObject.transform.rotation = mainCameraTransform.rotation;
         }
     }
 
