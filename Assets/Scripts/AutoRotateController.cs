@@ -24,12 +24,8 @@ public class AutoRotateController : MonoBehaviour
 
     void Update()
     {
-        // Check the 'isSelected' property of the XRGrabInteractable component directly.
-        // 'isSelected' is TRUE when a user is grabbing the object.
         if (!beenGrabbed)
         {
-            // If the user is NOT interacting, rotate the object.
-            // Use a visibly fast speed like 90 degrees/second initially.
             transform.Rotate(Vector3.up, rotationSpeed * Time.deltaTime, Space.Self);
         }
     }

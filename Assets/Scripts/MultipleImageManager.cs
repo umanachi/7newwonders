@@ -69,21 +69,7 @@ public class MultipleImageManager : MonoBehaviour
             m_arObjects[trackedImage.referenceImage.name].gameObject.SetActive(false);
             return;
         }
-        /*
-        Pose pose = new Pose(trackedImage.transform.position, trackedImage.transform.rotation);
-        var result = await _anchorManager.TryAddAnchorAsync(pose);
-
-        if (result.status.IsSuccess())
-        {
-            ARAnchor anchor = result.value;
-            m_arObjects[trackedImage.referenceImage.name].transform.SetParent(anchor.transform);
-            m_arObjects[trackedImage.referenceImage.name].transform.localPosition = Vector3.zero;
-            m_arObjects[trackedImage.referenceImage.name].transform.localRotation = Quaternion.identity;
-            m_arObjects[trackedImage.referenceImage.name].gameObject.SetActive(true);
-        }
-        */
-        //if (!(m_arObjects[trackedImage.referenceImage.name].activeSelf))
-        //{
+        
         if (!m_arObjects[trackedImage.referenceImage.name].activeSelf)
         {
             m_arObjects[trackedImage.referenceImage.name].transform.position = trackedImage.transform.position;
@@ -91,11 +77,5 @@ public class MultipleImageManager : MonoBehaviour
             m_arObjects[trackedImage.referenceImage.name].transform.SetParent(null);
             m_arObjects[trackedImage.referenceImage.name].gameObject.SetActive(true);
         }
-        
-        //}
-
-
-
     }
-
 }
